@@ -12,6 +12,16 @@ An extension for **Stable Diffusion WebUI Forge (Neo)** that frees VRAM on deman
 - **Dedicated `Memory Release` tab** (in the top tab bar) with the same action plus a live free-VRAM readout and a refresh button.
 - **Automatic** light cleanup after every generation: `gc.collect()` + `soft_empty_cache()` (empties the CUDA cache without unloading models, so the next generation isn't slowed down).
 
+### Where to find it
+
+In **txt2img** or **img2img**, click the **🧹 broom** below **Generate** to unload models. The screenshot shows the button circled in red.
+
+![The broom button circled in red to the right of the clipboard below Generate](docs/images/toolbar.svg)
+
+Open the **Memory Release** tab to check free VRAM. **Refresh** updates the reading without unloading models.
+
+![Memory Release tab showing free VRAM and the Unload Models and Refresh buttons](docs/images/memory-release.png)
+
 ### Typical workflow
 1. Finish your generations in Forge Neo.
 2. Click the **`🧹`** button below **Generate** (or use the **Memory Release** tab).
